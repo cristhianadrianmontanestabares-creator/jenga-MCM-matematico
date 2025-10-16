@@ -1,0 +1,170 @@
+<!doctype html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MÚLTIPLOS EN EQUILIBRIO</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #74EBD5 0%, #9FACE6 100%);
+      color: #222;
+      text-align: center;
+      background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxjaXJjbGUgY3g9IjIwIiBjeT0iMjAiIHI9IjQiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4xKSIvPgogIDxjaXJjbGUgY3g9IjgwIiBjeT0iNDAiIHI9IjMiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4xKSIvPgogIDxjaXJjbGUgY3g9IjQ1IiBjeT0iNzAiIHI9IjUiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4xKSIvPgogIDx0ZXh0IHg9IjcwIiB5PSI5MCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIiBmb250LXNpemU9IjEwIj4rPC90ZXh0Pgo8L3N2Zz4=');
+      background-size: cover;
+    }
+    header {
+      padding: 40px;
+      color: white;
+      background: linear-gradient(135deg, #F7971E, #FFD200);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    h1 { margin: 0; font-size: 2.2em; }
+    .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin: 40px 0; }
+    .menu a { background: white; color: #222; padding: 15px 25px; border-radius: 10px; font-weight: bold; text-decoration: none; box-shadow: 0 5px 15px rgba(0,0,0,0.2); transition: 0.3s; }
+    .menu a:hover { transform: scale(1.1); background: #FFD200; }
+    section { display: none; max-width: 900px; margin: 30px auto; background: rgba(255,255,255,0.9); padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); text-align: left; position: relative; }
+    section.active { display: block; }
+    button.volver { background: #F7971E; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-weight: bold; cursor: pointer; margin-top: 20px; }
+    img.jenga { width: 180px; display: block; margin: 20px auto; }/* Mimo, el ratón matemático */
+.mimo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 120px;
+  text-align: center;
+  z-index: 1000;
+}
+.mimo img { width: 100px; animation: bounce 2s infinite alternate; }
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-10px); }
+}
+.mimo p {
+  background: white;
+  border-radius: 10px;
+  padding: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  font-size: 0.9em;
+  color: #333;
+  margin-top: 5px;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MÚLTIPLOS EN EQUILIBRIO</h1>
+    <p>Jenga Matemático para aprender el Mínimo Común Múltiplo (MCM)</p>
+  </header>  <div class="menu">
+    <a href="#" data-target="quees">¿Qué es?</a>
+    <a href="#" data-target="integrantes">Integrantes</a>
+    <a href="#" data-target="nivel">Nivel Educativo</a>
+    <a href="#" data-target="pensamiento">Pensamiento Matemático</a>
+    <a href="#" data-target="objetivos">Objetivos</a>
+    <a href="#" data-target="estructura">Estructura Física</a>
+    <a href="#" data-target="manual">Manual de Instrucciones</a>
+  </div>  <section id="quees">
+    <h2>¿Qué es "Múltiplos en equilibrio"?</h2>
+    <p>“Múltiplos en equilibrio” combina el juego Jenga con actividades para practicar el Mínimo Común Múltiplo (MCM). Su objetivo es fortalecer el aprendizaje de forma práctica, colaborativa y divertida. Representa equilibrio entre lo lúdico y lo educativo, mostrando que aprender puede ser tan entretenido como mantener la torre en pie.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Jenga_classic.jpg" class="jenga" alt="Jenga">
+    <button class="volver">Volver al menú</button>
+  </section>  <section id="integrantes">
+    <h2>Integrantes</h2>
+    <ul>
+      <li>Helen Saray Zuluaga Rodrígues</li>
+      <li>Angie Katherine Navarro Marín</li>
+      <li>Gabriela Alejo Blanco</li>
+      <li>Cristhian Adrián Montañez Tabares</li>
+    </ul>
+    <button class="volver">Volver al menú</button>
+  </section>  <section id="nivel">
+    <h2>Nivel Educativo al que va dirigido</h2>
+    <p>El Jenga del MCM está diseñado para estudiantes de sexto y séptimo grado. Su propósito es fortalecer la comprensión del Mínimo Común Múltiplo de manera práctica e interactiva, promoviendo el pensamiento lógico, la colaboración y el entusiasmo por las matemáticas.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Jenga_classic.jpg" class="jenga" alt="Jenga">
+    <button class="volver">Volver al menú</button>
+  </section>  <section id="pensamiento">
+    <h2>Pensamiento Matemático</h2>
+    <h3>Pensamiento numérico</h3>
+    <p>Los estudiantes deben calcular el MCM, trabajando con múltiplos y divisores, ejercitando el razonamiento sobre las propiedades de los números naturales.</p>
+    <h3>Pensamiento variacional</h3>
+    <p>Permite identificar patrones y regularidades en los múltiplos, reconociendo el primero que coincide. Fomenta la comprensión de la relación entre los números.</p>
+    <h3>Pensamiento aleatorio</h3>
+    <p>El componente de azar aparece al sacar una tarjeta sin saber qué números tocarán, incluyendo así una noción básica de probabilidad.</p>
+    <button class="volver">Volver al menú</button>
+  </section>  <section id="objetivos">
+    <h2>Objetivos</h2>
+    <h3>Objetivo general</h3>
+    <p>Favorecer el aprendizaje del Mínimo Común Múltiplo mediante una dinámica lúdica que combine el cálculo con la estrategia y la concentración.</p>
+    <h3>Objetivos específicos</h3>
+    <ul>
+      <li>Diseñar actividades lúdicas basadas en el cálculo del MCM.</li>
+      <li>Promover el razonamiento lógico y la resolución de problemas.</li>
+      <li>Fomentar la colaboración, la comunicación y el aprendizaje significativo.</li>
+    </ul>
+    <button class="volver">Volver al menú</button>
+  </section>  <section id="estructura">
+    <h2>Estructura Física</h2>
+    <p>El juego incluye:</p>
+    <ul>
+      <li>54 piezas de madera numeradas con resultados de MCM.</li>
+      <li>Tarjetas laminadas con ejercicios sobre el cálculo del MCM.</li>
+      <li>Manual de instrucciones con reglas y guía de uso.</li>
+      <li>Todo presentado en una caja grande de material resistente.</li>
+    </ul>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Jenga_classic.jpg" class="jenga" alt="Jenga">
+    <button class="volver">Volver al menú</button>
+  </section>  <section id="manual">
+    <h2>Manual de Instrucciones</h2>
+    <ol>
+      <li>Los jugadores arman la torre de Jenga.</li>
+      <li>En lugar de sacar cualquier bloque, deben tomar una carta con un problema matemático.</li>
+      <li>Calcular el MCM de los dos números del problema.</li>
+      <li>Buscar y retirar el bloque numerado con ese resultado.</li>
+      <li>El equipo con más aciertos gana si la torre se derrumba.</li>
+    </ol>
+    <button class="volver">Volver al menú</button>
+  </section>  <div class="mimo">
+    <img src="https://cdn.pixabay.com/photo/2020/06/10/19/17/mouse-5284448_1280.png" alt="Mimo el ratón matemático">
+    <p id="mimo-texto">¡Hola! Soy Mimo, tu amigo matemático. ¡Te ayudaré a entender los múltiplos!</p>
+  </div>  <script>
+    const menuLinks = document.querySelectorAll('.menu a');
+    const sections = document.querySelectorAll('section');
+    const volverBtns = document.querySelectorAll('.volver');
+    const mimoTexto = document.getElementById('mimo-texto');
+
+    const frases = [
+      'Recuerda: el MCM es el primer múltiplo común entre dos números.',
+      '¡Saca el bloque correcto para mantener el equilibrio!',
+      'Piensa en los múltiplos de cada número y busca el que se repite primero.',
+      '¡Mantén la torre firme y tus cálculos precisos!'
+    ];
+
+    function fraseAleatoria() {
+      mimoTexto.textContent = frases[Math.floor(Math.random() * frases.length)];
+    }
+
+    setInterval(fraseAleatoria, 6000);
+
+    menuLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = link.dataset.target;
+        sections.forEach(sec => sec.classList.remove('active'));
+        document.getElementById(target).classList.add('active');
+        document.querySelector('.menu').style.display = 'none';
+        fraseAleatoria();
+      });
+    });
+
+    volverBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        sections.forEach(sec => sec.classList.remove('active'));
+        document.querySelector('.menu').style.display = 'flex';
+        mimoTexto.textContent = '¡Hola! Soy Mimo, tu amigo matemático. ¡Te ayudaré a entender los múltiplos!';
+      });
+    });
+  </script></body>
+</html>
